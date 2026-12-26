@@ -1,0 +1,38 @@
+{
+  "INC-001": {
+    "findings": [
+      {
+        "failure_type": "http_503",
+        "service_region": "checkout/eu-west-1",
+        "peak_error_rate": 12,
+        "occurrence_count": 3,
+        "evidence": "checkout/eu-west-1 saw 3 HTTP 503 spikes at 12%."
+      }
+    ]
+  },
+  "INC-002": {
+    "findings": [
+      {
+        "failure_type": "timeout",
+        "service_region": "queue/us-east-1",
+        "peak_error_rate": 4,
+        "occurrence_count": 2,
+        "evidence": "queue/us-east-1 saw 2 timeout bursts at 4%."
+      }
+    ]
+  },
+  "INC-003": {
+    "findings": [
+      {
+        "failure_type": "eviction",
+        "service_region": "cache/eu-west-2",
+        "peak_error_rate": 8,
+        "occurrence_count": 1,
+        "evidence": "cache/eu-west-2 saw 1 eviction burst at 8%."
+      }
+    ]
+  },
+  "INC-004": {
+    "findings": []
+  }
+}

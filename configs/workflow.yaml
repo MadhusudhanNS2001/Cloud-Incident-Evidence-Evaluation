@@ -1,0 +1,65 @@
+use_case: cloud-incident-evidence-evaluation
+dataset:
+  id_column: record_id
+  text_column: report
+pipeline:
+- type: operation
+  operation: prepare
+  config:
+    structured_pattern: (?m)^INCIDENT:\s
+  name: prepare
+- type: chain
+  steps:
+  - prompt: sections
+    schema: configs/schemas/sections.json
+    routes:
+    - structured
+    - handoff
+  - prompt: extract
+    schema: configs/schemas/extract.json
+    routes:
+    - structured
+    - handoff
+  - prompt: normalize
+    schema: configs/schemas/normalize.json
+    routes:
+    - structured
+    - handoff
+  - prompt: group
+    schema: configs/schemas/group.json
+    routes:
+    - structured
+    - handoff
+  name: extraction_chain
+- type: prompt
+  prompt: judge
+  config:
+    prompt: judge
+    schema: configs/schemas/judge.json
+    judge: true
+  name: judge
+- type: operation
+  operation: finalize
+  config:
+    comparison_fields:
+    - failure_type
+    - service_region
+    - peak_error_rate
+    - occurrence_count
+  name: finalize
+models:
+  primary:
+    endpoint_env: AZURE_OPENAI_ENDPOINT
+    key_env: AZURE_OPENAI_API_KEY
+    version_env: AZURE_OPENAI_API_VERSION
+    deployment_env: AZURE_OPENAI_PRIMARY_DEPLOYMENT
+  secondary:
+    endpoint_env: AZURE_OPENAI_ENDPOINT
+    key_env: AZURE_OPENAI_API_KEY
+    version_env: AZURE_OPENAI_API_VERSION
+    deployment_env: AZURE_OPENAI_SECONDARY_DEPLOYMENT
+judge_model:
+  endpoint_env: AZURE_OPENAI_ENDPOINT
+  key_env: AZURE_OPENAI_API_KEY
+  version_env: AZURE_OPENAI_API_VERSION
+  deployment_env: AZURE_OPENAI_JUDGE_DEPLOYMENT

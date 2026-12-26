@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "failure_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "service_region": {
+            "type": "string",
+            "minLength": 1
+          },
+          "peak_error_rate": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "occurrence_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "failure_type",
+          "service_region",
+          "peak_error_rate",
+          "occurrence_count",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "findings"
+  ],
+  "additionalProperties": false
+}

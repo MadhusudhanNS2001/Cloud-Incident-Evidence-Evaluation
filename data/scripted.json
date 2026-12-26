@@ -1,0 +1,296 @@
+{
+  "primary": {
+    "INC-001": {
+      "sections": {
+        "observations": [
+          "checkout/eu-west-1 saw 3 HTTP 503 spikes at 12%."
+        ]
+      },
+      "extract": {
+        "findings": [
+          {
+            "failure_type": "http_503",
+            "service_region": "checkout/eu-west-1",
+            "peak_error_rate": 12,
+            "occurrence_count": 3,
+            "evidence": "checkout/eu-west-1 saw 3 HTTP 503 spikes at 12%."
+          }
+        ]
+      },
+      "normalize": {
+        "findings": [
+          {
+            "failure_type": "http_503",
+            "service_region": "checkout/eu-west-1",
+            "peak_error_rate": 12,
+            "occurrence_count": 3,
+            "evidence": "checkout/eu-west-1 saw 3 HTTP 503 spikes at 12%."
+          }
+        ]
+      },
+      "group": {
+        "findings": [
+          {
+            "failure_type": "http_503",
+            "service_region": "checkout/eu-west-1",
+            "peak_error_rate": 12,
+            "occurrence_count": 3,
+            "evidence": "checkout/eu-west-1 saw 3 HTTP 503 spikes at 12%."
+          }
+        ]
+      }
+    },
+    "INC-002": {
+      "sections": {
+        "observations": [
+          "queue/us-east-1 saw 2 timeout bursts at 4%."
+        ]
+      },
+      "extract": {
+        "findings": [
+          {
+            "failure_type": "timeout",
+            "service_region": "queue/us-east-1",
+            "peak_error_rate": 4,
+            "occurrence_count": 2,
+            "evidence": "queue/us-east-1 saw 2 timeout bursts at 4%."
+          }
+        ]
+      },
+      "normalize": {
+        "findings": [
+          {
+            "failure_type": "timeout",
+            "service_region": "queue/us-east-1",
+            "peak_error_rate": 4,
+            "occurrence_count": 2,
+            "evidence": "queue/us-east-1 saw 2 timeout bursts at 4%."
+          }
+        ]
+      },
+      "group": {
+        "findings": [
+          {
+            "failure_type": "timeout",
+            "service_region": "queue/us-east-1",
+            "peak_error_rate": 4,
+            "occurrence_count": 2,
+            "evidence": "queue/us-east-1 saw 2 timeout bursts at 4%."
+          }
+        ]
+      }
+    },
+    "INC-003": {
+      "sections": {
+        "observations": [
+          "cache/eu-west-2 saw 1 eviction burst at 8%."
+        ]
+      },
+      "extract": {
+        "findings": [
+          {
+            "failure_type": "eviction",
+            "service_region": "cache/eu-west-2",
+            "peak_error_rate": 8,
+            "occurrence_count": 1,
+            "evidence": "cache/eu-west-2 saw 1 eviction burst at 8%."
+          }
+        ]
+      },
+      "normalize": {
+        "findings": [
+          {
+            "failure_type": "eviction",
+            "service_region": "cache/eu-west-2",
+            "peak_error_rate": 8,
+            "occurrence_count": 1,
+            "evidence": "cache/eu-west-2 saw 1 eviction burst at 8%."
+          }
+        ]
+      },
+      "group": {
+        "findings": [
+          {
+            "failure_type": "eviction",
+            "service_region": "cache/eu-west-2",
+            "peak_error_rate": 8,
+            "occurrence_count": 1,
+            "evidence": "cache/eu-west-2 saw 1 eviction burst at 8%."
+          }
+        ]
+      }
+    },
+    "INC-004": {
+      "sections": {
+        "observations": [
+          "Search completed normally; no failure observed."
+        ]
+      },
+      "extract": {
+        "findings": []
+      },
+      "normalize": {
+        "findings": []
+      },
+      "group": {
+        "findings": []
+      }
+    }
+  },
+  "secondary": {
+    "INC-001": {
+      "sections": {
+        "observations": [
+          "checkout/eu-west-1 saw 3 HTTP 503 spikes at 12%."
+        ]
+      },
+      "extract": {
+        "findings": [
+          {
+            "failure_type": "http_503",
+            "service_region": "checkout/eu-west-1",
+            "peak_error_rate": 12,
+            "occurrence_count": 3,
+            "evidence": "checkout/eu-west-1 saw 3 HTTP 503 spikes at 12%."
+          }
+        ]
+      },
+      "normalize": {
+        "findings": [
+          {
+            "failure_type": "http_503",
+            "service_region": "checkout/eu-west-1",
+            "peak_error_rate": 12,
+            "occurrence_count": 3,
+            "evidence": "checkout/eu-west-1 saw 3 HTTP 503 spikes at 12%."
+          }
+        ]
+      },
+      "group": {
+        "findings": [
+          {
+            "failure_type": "http_503",
+            "service_region": "checkout/eu-west-1",
+            "peak_error_rate": 12,
+            "occurrence_count": 3,
+            "evidence": "checkout/eu-west-1 saw 3 HTTP 503 spikes at 12%."
+          }
+        ]
+      }
+    },
+    "INC-002": {
+      "sections": {
+        "observations": [
+          "queue/us-east-1 saw 2 timeout bursts at 4%."
+        ]
+      },
+      "extract": {
+        "findings": [
+          {
+            "failure_type": "timeout",
+            "service_region": "queue/us-east-1",
+            "peak_error_rate": 4,
+            "occurrence_count": 2,
+            "evidence": "queue/us-east-1 saw 2 timeout bursts at 4%."
+          }
+        ]
+      },
+      "normalize": {
+        "findings": [
+          {
+            "failure_type": "timeout",
+            "service_region": "queue/us-east-1",
+            "peak_error_rate": 4,
+            "occurrence_count": 2,
+            "evidence": "queue/us-east-1 saw 2 timeout bursts at 4%."
+          }
+        ]
+      },
+      "group": {
+        "findings": []
+      }
+    },
+    "INC-003": {
+      "sections": {
+        "observations": [
+          "cache/eu-west-2 saw 1 eviction burst at 8%."
+        ]
+      },
+      "extract": {
+        "findings": [
+          {
+            "failure_type": "eviction",
+            "service_region": "cache/eu-west-2",
+            "peak_error_rate": 8,
+            "occurrence_count": 1,
+            "evidence": "cache/eu-west-2 saw 1 eviction burst at 8%."
+          }
+        ]
+      },
+      "normalize": {
+        "findings": [
+          {
+            "failure_type": "eviction",
+            "service_region": "cache/eu-west-2",
+            "peak_error_rate": 8,
+            "occurrence_count": 1,
+            "evidence": "cache/eu-west-2 saw 1 eviction burst at 8%."
+          }
+        ]
+      },
+      "group": {
+        "findings": [
+          {
+            "failure_type": "eviction",
+            "service_region": "cache/eu-west-2",
+            "peak_error_rate": 8,
+            "occurrence_count": 1,
+            "evidence": "cache/eu-west-2 saw 1 eviction burst at 8%."
+          }
+        ]
+      }
+    },
+    "INC-004": {
+      "sections": {
+        "observations": [
+          "Search completed normally; no failure observed."
+        ]
+      },
+      "extract": {
+        "findings": []
+      },
+      "normalize": {
+        "findings": []
+      },
+      "group": {
+        "findings": []
+      }
+    }
+  },
+  "judge": {
+    "INC-001": {
+      "judge": {
+        "score": 1,
+        "reason": "Grounded in the supplied report."
+      }
+    },
+    "INC-002": {
+      "judge": {
+        "score": 1,
+        "reason": "Grounded in the supplied report."
+      }
+    },
+    "INC-003": {
+      "judge": {
+        "score": 1,
+        "reason": "Grounded in the supplied report."
+      }
+    },
+    "INC-004": {
+      "judge": {
+        "score": 1,
+        "reason": "Grounded in the supplied report."
+      }
+    }
+  }
+}

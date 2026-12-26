@@ -1,0 +1,41 @@
+sections:
+  structured:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/sections/structured/1.0.0.yaml
+  handoff:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/sections/handoff/1.0.0.yaml
+extract:
+  structured:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/extract/structured/1.0.0.yaml
+  handoff:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/extract/handoff/1.0.0.yaml
+normalize:
+  structured:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/normalize/structured/1.0.0.yaml
+  handoff:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/normalize/handoff/1.0.0.yaml
+group:
+  structured:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/group/structured/1.0.0.yaml
+  handoff:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/group/handoff/1.0.0.yaml
+judge:
+  default:
+    active: 1.0.0
+    versions:
+      1.0.0: configs/prompts/judge/default/1.0.0.yaml
